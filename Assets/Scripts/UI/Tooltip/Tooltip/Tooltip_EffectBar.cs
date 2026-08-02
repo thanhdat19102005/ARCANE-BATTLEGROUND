@@ -1,0 +1,1 @@
+public class Tooltip_EffectBar : ITooltip<TooltipWindow_EffectBar> { }

@@ -1,0 +1,493 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 444a6e259ebc4858831e20c2880f1258, type: 3}
+  m_Name: All Champion Data
+  m_EditorClassIdentifier: 
+  commonInitBounty:
+    _Keys: 00000000010000000200000003000000040000000500000006000000070000000800000009000000
+    _Values:
+    - _Value:
+        value: 300000
+    - _Value:
+        value: 0
+    - _Value:
+        value: 150000
+    - _Value:
+        value: 0
+    - _Value:
+        value: 90000
+    - _Value:
+        value: 0
+    - _Value:
+        value: 90000
+    - _Value:
+        value: 0
+    - _Value:
+        value: 0
+    - _Value:
+        value: 1000
+    _KeyNames:
+    - Gold_Kill
+    - Gold_Team
+    - Gold_Assist
+    - Gold_Near
+    - Exp_Kill
+    - Exp_Team
+    - Exp_Assist
+    - Exp_Near
+    - CreepScore
+    - KillScore
+    _EditorSessionCode:
+      serializedVersion: 2
+      Hash: bba90e41ad8b2963cc9a8a735945a29e
+    _KeySynced: 1
+  value:
+    _Keys: 000000000100000002000000
+    _Values:
+    - _Value:
+        name: Yasuo
+        description: "K\u1EBB b\u1EA5t dung th\u1EE9"
+        stats:
+          _Keys: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f00000010000000110000001200000013000000
+          _Values:
+          - _Value:
+              value: 590000
+          - _Value:
+              value: 100000
+          - _Value:
+              value: 345000
+          - _Value:
+              value: 32000
+          - _Value:
+              value: 32000
+          - _Value:
+              value: 175000
+          - _Value:
+              value: 6500
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 500000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 697
+          - _Value:
+              value: 65000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          _KeyNames:
+          - Health
+          - Mana
+          - MoveSpeed
+          - Armor
+          - MagicRes
+          - AttackRange
+          - HealthRegen
+          - ManaRegen
+          - CritChance
+          - PhysicDamage
+          - MagicDamage
+          - AttackSpeed
+          - UnitRadius
+          - AbilityHaste
+          - LifeSteal
+          - Omnivamp
+          - MagicPen
+          - ArmorPen
+          - Tenacity
+          - HealShieldPower
+          _EditorSessionCode:
+            serializedVersion: 2
+            Hash: ee01513d74a285db8581332c3c5ad424
+          _KeySynced: 1
+        statsPerLevel:
+          _Keys: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f00000010000000110000001200000013000000
+          _Values:
+          - _Value:
+              value: 110000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 4600
+          - _Value:
+              value: 2050
+          - _Value:
+              value: 0
+          - _Value:
+              value: 900
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 3000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 3500
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          _KeyNames:
+          - Health
+          - Mana
+          - MoveSpeed
+          - Armor
+          - MagicRes
+          - AttackRange
+          - HealthRegen
+          - ManaRegen
+          - CritChance
+          - PhysicDamage
+          - MagicDamage
+          - AttackSpeed
+          - UnitRadius
+          - AbilityHaste
+          - LifeSteal
+          - Omnivamp
+          - MagicPen
+          - ArmorPen
+          - Tenacity
+          - HealShieldPower
+          _EditorSessionCode:
+            serializedVersion: 2
+            Hash: ee01513d74a285db8581332c3c5ad424
+          _KeySynced: 1
+        avatar: {fileID: 21300000, guid: c547a5ed98baa7f4f90bc0c51a7939bf, type: 3}
+        passive: {fileID: 11400000, guid: 423baccc25d04a1489be827112c0a76f, type: 2}
+        skills: []
+    - _Value:
+        name: Ashe
+        description: "Cung b\u0103ng"
+        stats:
+          _Keys: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f00000010000000110000001200000013000000
+          _Values:
+          - _Value:
+              value: 610000
+          - _Value:
+              value: 280000
+          - _Value:
+              value: 325000
+          - _Value:
+              value: 26000
+          - _Value:
+              value: 30000
+          - _Value:
+              value: 600000
+          - _Value:
+              value: 3500
+          - _Value:
+              value: 7000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 59000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 2000
+          - _Value:
+              value: 65000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          _KeyNames:
+          - Health
+          - Mana
+          - MoveSpeed
+          - Armor
+          - MagicRes
+          - AttackRange
+          - HealthRegen
+          - ManaRegen
+          - CritChance
+          - PhysicDamage
+          - MagicDamage
+          - AttackSpeed
+          - UnitRadius
+          - AbilityHaste
+          - LifeSteal
+          - Omnivamp
+          - MagicPen
+          - ArmorPen
+          - Tenacity
+          - HealShieldPower
+          _EditorSessionCode:
+            serializedVersion: 2
+            Hash: bba90e41ad8b2963cc9a8a735945a29e
+          _KeySynced: 1
+        statsPerLevel:
+          _Keys: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f00000010000000110000001200000013000000
+          _Values:
+          - _Value:
+              value: 101000
+          - _Value:
+              value: 35000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 4600
+          - _Value:
+              value: 1300
+          - _Value:
+              value: 0
+          - _Value:
+              value: 550
+          - _Value:
+              value: 650
+          - _Value:
+              value: 0
+          - _Value:
+              value: 2950
+          - _Value:
+              value: 0
+          - _Value:
+              value: 3330
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          _KeyNames:
+          - Health
+          - Mana
+          - MoveSpeed
+          - Armor
+          - MagicRes
+          - AttackRange
+          - HealthRegen
+          - ManaRegen
+          - CritChance
+          - PhysicDamage
+          - MagicDamage
+          - AttackSpeed
+          - UnitRadius
+          - AbilityHaste
+          - LifeSteal
+          - Omnivamp
+          - MagicPen
+          - ArmorPen
+          - Tenacity
+          - HealShieldPower
+          _EditorSessionCode:
+            serializedVersion: 2
+            Hash: bba90e41ad8b2963cc9a8a735945a29e
+          _KeySynced: 1
+        avatar: {fileID: 21300000, guid: 493c3ba7001ab124a84b6994c222f08c, type: 3}
+        passive: {fileID: 11400000, guid: 423baccc25d04a1489be827112c0a76f, type: 2}
+        skills:
+        - {fileID: 11400000, guid: cf6ee00927b12b399afe66ad4d3a8fc1, type: 2}
+        - {fileID: 11400000, guid: dcfd3c8c9eb89d9c3b4e4e9fa4dabb28, type: 2}
+        - {fileID: 11400000, guid: cfa797fb6d85bcfb1a4fde7ce51c781b, type: 2}
+        - {fileID: 11400000, guid: 8a0146413cfb8835682ce542f1b2ef8f, type: 2}
+    - _Value:
+        name: Garen
+        description: "S\u1EE9c m\u1EA1nh c\u1EE7a Demacia"
+        stats:
+          _Keys: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f00000010000000110000001200000013000000
+          _Values:
+          - _Value:
+              value: 690000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 340000
+          - _Value:
+              value: 38000
+          - _Value:
+              value: 32000
+          - _Value:
+              value: 175000
+          - _Value:
+              value: 8000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 69000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 625
+          - _Value:
+              value: 65000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          _KeyNames:
+          - Health
+          - Mana
+          - MoveSpeed
+          - Armor
+          - MagicRes
+          - AttackRange
+          - HealthRegen
+          - ManaRegen
+          - CritChance
+          - PhysicDamage
+          - MagicDamage
+          - AttackSpeed
+          - UnitRadius
+          - AbilityHaste
+          - LifeSteal
+          - Omnivamp
+          - MagicPen
+          - ArmorPen
+          - Tenacity
+          - HealShieldPower
+          _EditorSessionCode:
+            serializedVersion: 2
+            Hash: ee01513d74a285db8581332c3c5ad424
+          _KeySynced: 1
+        statsPerLevel:
+          _Keys: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f00000010000000110000001200000013000000
+          _Values:
+          - _Value:
+              value: 98000
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 4200
+          - _Value:
+              value: 1550
+          - _Value:
+              value: 0
+          - _Value:
+              value: 500
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 4500
+          - _Value:
+              value: 0
+          - _Value:
+              value: 3650
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          - _Value:
+              value: 0
+          _KeyNames:
+          - Health
+          - Mana
+          - MoveSpeed
+          - Armor
+          - MagicRes
+          - AttackRange
+          - HealthRegen
+          - ManaRegen
+          - CritChance
+          - PhysicDamage
+          - MagicDamage
+          - AttackSpeed
+          - UnitRadius
+          - AbilityHaste
+          - LifeSteal
+          - Omnivamp
+          - MagicPen
+          - ArmorPen
+          - Tenacity
+          - HealShieldPower
+          _EditorSessionCode:
+            serializedVersion: 2
+            Hash: ee01513d74a285db8581332c3c5ad424
+          _KeySynced: 1
+        avatar: {fileID: 21300000, guid: 6b0101816f3098f48af7a1b7386615ea, type: 3}
+        passive: {fileID: 11400000, guid: 423baccc25d04a1489be827112c0a76f, type: 2}
+        skills: []
+    _KeyNames:
+    - Yasuo
+    - Ashe
+    - Garen
+    _EditorSessionCode:
+      serializedVersion: 2
+      Hash: bba90e41ad8b2963cc9a8a735945a29e
+    _KeySynced: 1
