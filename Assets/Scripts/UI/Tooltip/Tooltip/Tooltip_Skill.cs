@@ -1,0 +1,1 @@
+public class Tooltip_Skill : ITooltip<TooltipWindow_Skill> { }

@@ -1,0 +1,1 @@
+public class Tooltip_Simple : ITooltip<TooltipWindow_Simple> { }
